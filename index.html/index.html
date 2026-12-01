@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SkillNest Academy</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+<h1 id="home">SkillNest Academy</h1>
+<p><em>Online Course Information Website</em></p>
+<button class="menu-btn" id="menuBtn" type="button" aria-label="Toggle menu">&#9776; Menu</button>
+
+<nav>
+<ul id="menu">
+  <li><a href="#home">Home</a></li>
+  <li><a href="#about">About Us</a></li>
+  <li><a href="#courses">Courses</a>
+    <ul>
+      <li><a href="#fee">Fee Table</a></li>
+      <li><a href="#batch">Batch Schedule</a></li>
+    </ul>
+  </li>
+  <li><a href="#gallery">Gallery</a></li>
+  <li><a href="#enrol">Enrol Now</a></li>
+  <li><a href="#contact">Contact</a></li>
+  <li><a href="#sitemap">Sitemap</a></li>
+</ul>
+</nav>
+</header>
+
+<main>
+
+<!-- ================= HOME ================= -->
+<section>
+<svg class="banner" width="100%" viewBox="0 0 1200 300" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1c4fa8"/>
+      <stop offset="1" stop-color="#2f7be0"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="300" fill="url(#bg)"/>
+  <circle cx="1040" cy="110" r="105" fill="#ffffff" opacity="0.15"/>
+  <circle cx="940" cy="235" r="65" fill="#ffffff" opacity="0.15"/>
+  <text x="60" y="140" font-family="Arial, Helvetica, sans-serif" font-size="56" font-weight="bold" fill="#ffffff">Learn at your own pace</text>
+  <text x="60" y="195" font-family="Arial, Helvetica, sans-serif" font-size="32" fill="#ffffff">SkillNest Academy - Online Course Information</text>
+</svg>
+
+<h2>Welcome to SkillNest Academy</h2>
+<p>SkillNest Academy offers short online courses for students and working people who want to pick up a new skill without leaving home. This website tells you what courses we run, how long they take, what they cost and how you can reach us.</p>
+</section>
+
+<!-- ================= ABOUT ================= -->
+<section id="about">
+<h2>About Us</h2>
+<p>We are a small online learning centre in Greater Noida. Our classes are short, practical and held in the evening or on weekends, so that college students and working people can both join.</p>
+</section>
+
+<!-- ================= COURSES ================= -->
+<section id="courses">
+<h2>Courses</h2>
+
+<h3 id="fee">Course fee table</h3>
+<table id="feeTable" border="1" cellpadding="8" cellspacing="0">
+  <caption>Courses, duration and fees (2026 session)</caption>
+  <thead>
+  <tr>
+    <th>S.No.</th>
+    <th>Course</th>
+    <th>Level</th>
+    <th>Duration</th>
+    <th>Fee (INR)</th>
+  </tr>
+  </thead>
+  <tbody>
+  <tr>
+    <td>1</td>
+    <td>Web Development</td>
+    <td>Beginner</td>
+    <td>8 weeks</td>
+    <td>3,500</td>
+  </tr>
+  <tr>
+    <td>2</td>
+    <td>Python Programming</td>
+    <td>Beginner</td>
+    <td>10 weeks</td>
+    <td>4,000</td>
+  </tr>
+  <tr>
+    <td>3</td>
+    <td>Data Science</td>
+    <td>Intermediate</td>
+    <td>12 weeks</td>
+    <td>6,000</td>
+  </tr>
+  </tbody>
+</table>
+
+<div class="calc">
+  <strong>Fee calculator</strong> (3 or more learners get 10% off)<br><br>
+  <label for="calcCourse">Course:</label>
+  <select id="calcCourse">
+    <option value="3500">Web Development</option>
+    <option value="4000">Python Programming</option>
+    <option value="6000">Data Science</option>
+  </select>
+  <label for="calcSeats">Learners:</label>
+  <input type="number" id="calcSeats" value="1" min="1" max="10">
+  <button class="submit" id="calcBtn" type="button">Calculate</button>
+  <div id="fee-result"></div>
+</div>
+
+<h3 id="batch">Batch schedule</h3>
+<table border="1" cellpadding="8" cellspacing="0">
+  <caption>Upcoming batches</caption>
+  <thead>
+  <tr><th>Course</th><th>Start date</th><th>Days</th><th>Timing</th></tr>
+  </thead>
+  <tbody>
+  <tr><td>Web Development</td><td>05 Dec 2026</td><td>Mon, Wed, Fri</td><td>6:00 - 7:30 PM</td></tr>
+  <tr><td>Python Programming</td><td>12 Dec 2026</td><td>Tue, Thu</td><td>7:00 - 9:00 PM</td></tr>
+  <tr><td>Data Science</td><td>19 Dec 2026</td><td>Sat, Sun</td><td>10:00 AM - 12:00 PM</td></tr>
+  </tbody>
+</table>
+</section>
+
+<!-- ================= GALLERY ================= -->
+<section id="gallery">
+<h2>Gallery</h2>
+<div class="gallery">
+  <figure>
+    <img src="https://creativeanimation.org/images/courses/web-development.jpg" alt="Web Development live class" loading="lazy">
+    <figcaption>Web Development live class</figcaption>
+  </figure>
+  <figure>
+    <img src="https://miro.medium.com/v2/resize:fit:720/format:webp/1*tKhIpBdPe172fFJeWvLeEw.jpeg" alt="Python practice session" loading="lazy">
+    <figcaption>Python practice session</figcaption>
+  </figure>
+  <figure>
+    <img src="https://www.thinknexttraining.com/images/data-science-course-in-chandigarh-mob.jpg" alt="Data Science project demo" loading="lazy">
+    <figcaption>Data Science project demo</figcaption>
+  </figure>
+</div>
+</section>
+
+<!-- ================= ENROL NOW ================= -->
+<section id="enrol">
+<h2>Course Enrolment Form</h2>
+<p>Fields marked with * are required.</p>
+
+<form id="enrolForm" action="#" method="post" novalidate>
+  <fieldset>
+    <legend>Personal details</legend>
+
+    <div class="field">
+      <label for="fullname">Full name *</label>
+      <input type="text" id="fullname" name="fullname" placeholder="Your full name" required>
+      <span class="err" id="e-fullname"></span>
+    </div>
+
+    <div class="field">
+      <label for="email">Email *</label>
+      <input type="email" id="email" name="email" placeholder="name@example.com" required>
+      <span class="err" id="e-email"></span>
+    </div>
+
+    <div class="field">
+      <label for="phone">Phone (10 digits) *</label>
+      <input type="tel" id="phone" name="phone" placeholder="9876543210" required>
+      <span class="err" id="e-phone"></span>
+    </div>
+
+    <div class="field">
+      <label for="course">Course *</label>
+      <select id="course" name="course" required>
+        <option value="">-- Select a course --</option>
+        <option>Web Development</option>
+        <option>Python Programming</option>
+        <option>Data Science</option>
+      </select>
+      <span class="err" id="e-course"></span>
+    </div>
+
+    <div class="field">
+      <label for="msg">Message (optional, max 120 characters)</label>
+      <textarea id="msg" name="msg" rows="3"></textarea>
+      <span class="err" id="e-msg"></span>
+    </div>
+  </fieldset>
+  <br>
+  <button class="submit" type="submit">Submit Enquiry</button>
+  <div class="success" id="success"></div>
+</form>
+</section>
+
+<!-- ================= CONTACT ================= -->
+<section id="contact">
+<h2>Contact Us</h2>
+<table border="1" cellpadding="8" cellspacing="0">
+  <caption>Office details</caption>
+  <tbody>
+  <tr><th>Address</th><td>Knowledge Park II, Greater Noida, Uttar Pradesh</td></tr>
+  <tr><th>Phone</th><td>+91 90000 00000</td></tr>
+  <tr><th>Email</th><td>info@skillnest.example</td></tr>
+  <tr><th>Office hours</th><td>Mon - Sat, 10:00 AM - 6:00 PM</td></tr>
+  </tbody>
+</table>
+</section>
+
+<!-- ================= SITEMAP ================= -->
+<section id="sitemap">
+<h2>Website Sitemap</h2>
+<p>This page lists every page of the website in the order of the site hierarchy.</p>
+
+<ul>
+  <li><a href="#home">Home</a>
+    <ul>
+      <li><a href="#about">About Us</a></li>
+      <li><a href="#courses">Courses</a>
+        <ul>
+          <li><a href="#fee">Fee Table</a></li>
+          <li><a href="#batch">Batch Schedule</a></li>
+        </ul>
+      </li>
+      <li><a href="#gallery">Gallery</a></li>
+      <li><a href="#enrol">Enrol Now</a></li>
+      <li><a href="#contact">Contact</a></li>
+      <li><a href="#sitemap">Sitemap</a></li>
+    </ul>
+  </li>
+</ul>
+</section>
+
+</main>
+
+<footer>
+<p>&copy; 2026 SkillNest Academy (demo website for a college capstone project). Greater Noida, Uttar Pradesh.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

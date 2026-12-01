@@ -1,0 +1,76 @@
+/* SkillNest Academy - external stylesheet (Module 3) */
+:root{--navy:#14325c;--teal:#0e8a7d;--sand:#f6f3ec;--ink:#222;--line:#d9d4c7;--grid:#8b95a5;--bad:#c0392b;--good:#1e8e4e;}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Georgia,"Times New Roman",serif;color:var(--ink);background:var(--sand);line-height:1.6}
+
+/* header + navigation */
+header{background:var(--navy);color:#fff;padding:14px 24px;position:sticky;top:0;z-index:10}
+header h1{font-size:1.6rem;letter-spacing:.5px}
+header p{font-size:.9rem;opacity:.85}
+.menu-btn{display:none;background:var(--teal);color:#fff;border:0;padding:8px 14px;margin-top:10px;border-radius:4px;font-size:1rem;cursor:pointer}
+#menu{list-style:none;display:flex;flex-wrap:wrap;gap:4px;margin-top:10px}
+#menu li{position:relative}
+#menu a{display:block;color:#fff;text-decoration:none;padding:6px 12px;border-radius:4px;font-family:Arial,sans-serif;font-size:.9rem}
+#menu a:hover{background:var(--teal)}
+#menu ul{list-style:none;display:none;position:absolute;left:0;top:100%;min-width:160px;background:var(--navy);border-radius:4px;box-shadow:0 4px 10px rgba(0,0,0,.25)}
+#menu li:hover > ul{display:block}
+
+/* page layout */
+main{max-width:1000px;margin:0 auto;padding:12px 24px}
+section{padding:18px 0}
+h2{color:var(--navy);margin-bottom:10px;border-bottom:2px solid var(--teal);padding-bottom:4px}
+h3{color:var(--navy);margin:14px 0 6px}
+.banner{display:block;width:100%;height:auto;border-radius:8px;margin-bottom:14px}
+section ul{margin-left:22px}
+a{color:var(--teal)}
+
+/* tables */
+table{width:100%;border-collapse:collapse;background:#fff;font-family:Arial,sans-serif;font-size:.92rem;margin-bottom:8px}
+caption{text-align:left;font-weight:bold;padding:6px 0;color:var(--navy)}
+th,td{border:1px solid var(--grid);padding:9px 10px;text-align:left}
+thead th{background:var(--navy);color:#fff}
+tbody tr:nth-child(even){background:#f1efe8}
+tbody tr:hover{background:#dcefec}
+#feeTable tbody tr{cursor:pointer}
+
+/* gallery */
+.gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.gallery figure{background:#fff;border:1px solid var(--line);border-radius:8px;overflow:hidden}
+.gallery img{display:block;width:100%;height:170px;object-fit:cover}
+.gallery figcaption{padding:8px 10px;font-size:.88rem}
+
+/* calculator */
+.calc{margin:14px 0;padding:14px;background:#fff;border:1px solid var(--line);border-radius:8px;font-family:Arial,sans-serif}
+.calc select,.calc input{padding:7px;margin:0 10px 6px 4px}
+.calc input{width:70px}
+#fee-result{display:none;margin-top:10px;padding:10px;background:#e8f5f2;border-left:4px solid var(--teal)}
+
+/* form */
+form{background:#fff;border:1px solid var(--line);border-radius:8px;padding:18px;max-width:560px}
+fieldset{border:1px solid var(--line);padding:14px;border-radius:6px}
+legend{padding:0 6px;color:var(--navy);font-weight:bold}
+.field{margin-bottom:12px;font-family:Arial,sans-serif}
+.field label{display:block;font-size:.88rem;margin-bottom:3px}
+.field input,.field select,.field textarea{width:100%;padding:8px;border:1px solid #aaa;border-radius:4px;font-size:.95rem}
+.field .bad{border-color:var(--bad);background:#fdf0ee}
+.field .ok{border-color:var(--good)}
+.err{color:var(--bad);font-size:.8rem;min-height:1em;display:block;margin-top:2px}
+button.submit{background:var(--teal);color:#fff;border:0;padding:10px 22px;border-radius:4px;font-size:1rem;cursor:pointer}
+button.submit:hover{background:var(--navy)}
+.success{display:none;margin-top:12px;padding:10px;background:#e4f5ea;border-left:4px solid var(--good);font-family:Arial,sans-serif}
+
+footer{text-align:center;padding:18px;font-size:.85rem;color:#555;border-top:1px solid var(--line);margin-top:20px}
+
+/* responsive: phones and small screens */
+@media (max-width:700px){
+  header{position:static}
+  .menu-btn{display:block}
+  #menu{display:none;flex-direction:column}
+  #menu.open{display:flex}
+  #menu ul{display:block;position:static;box-shadow:none;margin-left:14px}
+  .gallery{grid-template-columns:1fr}
+  main{padding:10px 14px}
+  table{font-size:.8rem}
+  th,td{padding:6px}
+}
